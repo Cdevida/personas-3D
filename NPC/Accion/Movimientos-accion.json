@@ -1,0 +1,937 @@
+[
+  {
+    "nombre": "saltar_la_valla",
+    "titulo": "Saltar la valla",
+    "grupo": "Saltar",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.55,
+      "hombre": 1.6
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 127_25 3–193, ella 127_27 3–193. A mano, dedos, cara, trayectoria y apoyos, extremidades.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "saltar_corriendo",
+    "titulo": "Saltar corriendo",
+    "grupo": "Saltar",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.7,
+      "hombre": 1.75
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 127_27 2–212, ella 127_25 2–207. A mano, dedos, cara, trayectoria y apoyos.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "trepar_un_muro",
+    "titulo": "Trepar un muro",
+    "grupo": "Saltar",
+    "bucle": false,
+    "segundos": {
+      "mujer": 2.4166666666666665,
+      "hombre": 2.533333333333333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 01_04 441–1020, ella 01_12 1750–2090. A mano, dedos, cara, trayectoria y apoyos, extremidades.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "descolgarse",
+    "titulo": "Descolgarse",
+    "grupo": "Saltar",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.9333333333333333,
+      "hombre": 2.0166666666666666
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 01_12 2260–2620, ella 01_11 1200–1530. A mano, dedos, cara, trayectoria y apoyos, extremidades.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "saltar_desde_alto",
+    "titulo": "Saltar desde alto",
+    "grupo": "Saltar",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.4666666666666666,
+      "hombre": 1.5333333333333334
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 01_11 1270–1580, ella 01_11 3510–3790. A mano, dedos, cara, trayectoria y apoyos.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "rodar_por_el_suelo",
+    "titulo": "Rodar por el suelo",
+    "grupo": "Saltar",
+    "bucle": false,
+    "segundos": {
+      "mujer": 2.1666666666666665,
+      "hombre": 2.0833333333333335
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 127_23 38–288, ella 128_10 52–326. A mano, dedos, cara, apoyos.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "tirarse_al_suelo",
+    "titulo": "Tirarse al suelo",
+    "grupo": "Saltar",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.2,
+      "hombre": 1.6333333333333333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Claves por apoyos. Referencias de proporciones y clavículas de CMU / CGSpeed, él 90_18 15–219, ella 128_09 42–172.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "pasar_por_debajo",
+    "titulo": "Pasar por debajo",
+    "grupo": "Saltar",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.4833333333333334,
+      "hombre": 1.7166666666666666
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 127_29 1–207, ella 127_29 15–203. A mano, dedos, cara, apoyos.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "avanzar_agachado",
+    "titulo": "Avanzar agachado",
+    "grupo": "Saltar",
+    "bucle": false,
+    "segundos": {
+      "mujer": 2.2,
+      "hombre": 3.3333333333333335
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 139_29 1505–1925, ella 139_29 868–1139. A mano, dedos, cara, trayectoria y apoyos, extremidades.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "arrastrarse",
+    "titulo": "Arrastrarse",
+    "grupo": "Saltar",
+    "bucle": false,
+    "segundos": {
+      "mujer": 3.05,
+      "hombre": 2.966666666666667
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 111_03 280–661, ella 111_03 375–794. A mano, dedos, cara, trayectoria y apoyos, extremidades.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "directo_derecho",
+    "titulo": "Directo derecho",
+    "grupo": "Golpear",
+    "bucle": false,
+    "segundos": {
+      "mujer": 0.9833333333333333,
+      "hombre": 1.3333333333333333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 13_17 150–298, ella 17_10 1456–1596. A mano, dedos, cara, apoyo y ajuste al impacto.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "guardia",
+    "titulo": "Guardia",
+    "grupo": "Golpear",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.5333333333333334,
+      "hombre": 1.65
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 13_18 476–684, ella 76_03 370–551. A mano, dedos, cara, apoyo y ajuste al impacto. Ramon 14_02 1075–1330. Carmen 17_10 1355–1540.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "directo_izquierdo",
+    "titulo": "Directo izquierdo",
+    "grupo": "Golpear",
+    "bucle": false,
+    "segundos": {
+      "mujer": 0.7333333333333333,
+      "hombre": 1.2333333333333334
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 135_09 434–620, ella 17_10 1540–1638. A mano, dedos, cara, apoyo y ajuste al impacto.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "gancho",
+    "titulo": "Gancho",
+    "grupo": "Golpear",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.35,
+      "hombre": 1.9333333333333333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 14_02 1703–1880, ella 17_10 785–965. A mano, dedos, cara, apoyo y ajuste al impacto. Ramon 15_13 1490–1686. Carmen 14_01 1761–1941.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "gancho_ascendente",
+    "titulo": "Gancho ascendente",
+    "grupo": "Golpear",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.4666666666666666,
+      "hombre": 1.7666666666666666
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 15_13 1490–1686, ella 17_10 2099–2241. A mano, dedos, cara, apoyo y ajuste al impacto.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "combinacion",
+    "titulo": "Combinación",
+    "grupo": "Golpear",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.6333333333333333,
+      "hombre": 2.3333333333333335
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 143_23 237–571 + 13_17 147–483, ella 17_10 1480–1710. A mano, dedos, cara, apoyo y ajuste al impacto.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "codazo",
+    "titulo": "Codazo",
+    "grupo": "Golpear",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.2,
+      "hombre": 1.35
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 14_02 941–1100, ella 13_17 1995–2162. A mano, dedos, cara, brazo activo.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "rodillazo",
+    "titulo": "Rodillazo",
+    "grupo": "Golpear",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.3,
+      "hombre": 1.3666666666666667
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 135_04 288–455, ella 144_05 715–904. A mano, dedos, cara, recogida de la pierna.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "patada_frontal",
+    "titulo": "Patada frontal",
+    "grupo": "Golpear",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.3,
+      "hombre": 1.7666666666666666
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 135_04 265–479, ella 144_05 2158–2370. A mano, dedos, cara, apoyo y ajuste al impacto.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "patada_lateral",
+    "titulo": "Patada lateral",
+    "grupo": "Golpear",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.7333333333333334,
+      "hombre": 2.1
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 135_11 453–730, ella 135_11 1187–1428. A mano, dedos, cara, apoyo y ajuste al impacto. Ramon 135_11 200–456. Carmen 135_11 2004–2224.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "patada_circular",
+    "titulo": "Patada circular",
+    "grupo": "Golpear",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.6,
+      "hombre": 1.75
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 135_07 10–223, ella 135_07 352–545. A mano, dedos, cara, apoyo y ajuste al impacto.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "empujon",
+    "titulo": "Empujón",
+    "grupo": "Golpear",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.45,
+      "hombre": 1.4666666666666666
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 13_17 159–339, ella 13_17 966–1158. A mano, dedos, cara, brazos y contacto.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "bloquear_arriba",
+    "titulo": "Bloquear arriba",
+    "grupo": "Defenderse",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.5333333333333334,
+      "hombre": 1.7666666666666666
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 135_10 1050–1286, ella 144_07 870–1108. A mano, dedos, cara, brazo activo.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "bloquear_abajo",
+    "titulo": "Bloquear abajo",
+    "grupo": "Defenderse",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.65,
+      "hombre": 1.8
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 135_05 448–681, ella 144_26 585–819. A mano, dedos, cara, brazo activo. Ramon 135_05 844–1092.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "cubrirse_la_cabeza",
+    "titulo": "Cubrirse la cabeza",
+    "grupo": "Defenderse",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.8,
+      "hombre": 1.85
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 76_03 805–1048, ella 23_20 16–241 + 76_01 71–279. A mano, dedos, cara, brazos y contacto.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "esquivar_atras",
+    "titulo": "Esquivar atras",
+    "grupo": "Defenderse",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.6333333333333333,
+      "hombre": 1.5333333333333334
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 76_01 58–270, ella 76_02 355–603. A mano, dedos, cara, altura de manos.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "esquivar_de_lado",
+    "titulo": "Esquivar de lado",
+    "grupo": "Defenderse",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.3333333333333333,
+      "hombre": 1.5166666666666666
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 76_03 583–818, ella 139_14 480–665. A mano, dedos, cara, altura de manos. Ramon 76_03 660–927. Carmen 139_14 627–822.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "agacharse_y_esquivar",
+    "titulo": "Agacharse y esquivar",
+    "grupo": "Defenderse",
+    "bucle": false,
+    "segundos": {
+      "mujer": 2.066666666666667,
+      "hombre": 2.0833333333333335
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 77_09 126–480 + 76_03 441–621, ella 139_09 534–912 + 139_14 482–680. A mano, dedos, cara, altura de manos.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "soltarse_de_un_agarre",
+    "titulo": "Soltarse de un agarre",
+    "grupo": "Defenderse",
+    "bucle": false,
+    "segundos": {
+      "mujer": 2.066666666666667,
+      "hombre": 2.25
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 19_03 106–412, ella 19_05 93–320. A mano, dedos, cara, brazos y contacto.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "agarrar_y_tirar",
+    "titulo": "Agarrar y tirar",
+    "grupo": "Defenderse",
+    "bucle": false,
+    "segundos": {
+      "mujer": 2.066666666666667,
+      "hombre": 2.25
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 18_03 106–412, ella 18_05 93–395. A mano, dedos, cara, brazos y contacto.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "forcejear",
+    "titulo": "Forcejear",
+    "grupo": "Defenderse",
+    "bucle": false,
+    "segundos": {
+      "mujer": 2.3833333333333333,
+      "hombre": 2.3833333333333333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 18_05 60–373, ella 19_05 60–373. A mano, dedos, cara, brazos y contacto.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "proteger_a_otro",
+    "titulo": "Proteger a otro",
+    "grupo": "Defenderse",
+    "bucle": false,
+    "segundos": {
+      "mujer": 2,
+      "hombre": 2.033333333333333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 22_10 31–310, ella 22_10 197–495. A mano, dedos, cara, apoyo y ajuste al impacto.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "golpe_en_la_cara",
+    "titulo": "Golpe en la cara",
+    "grupo": "Recibir",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.3166666666666667,
+      "hombre": 1.45
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 76_03 390–594, ella 76_02 146–339. A mano, dedos, cara, reacción de cabeza, columna y manos.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "golpe_en_el_cuerpo",
+    "titulo": "Golpe en el cuerpo",
+    "grupo": "Recibir",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.5166666666666666,
+      "hombre": 1.5833333333333333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 77_09 119–357 + 76_01 604–789, ella 139_09 524–771 + 76_02 174–359. A mano, dedos, cara, reacción de cabeza, columna y manos.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "tambalearse",
+    "titulo": "Tambalearse",
+    "grupo": "Recibir",
+    "bucle": false,
+    "segundos": {
+      "mujer": 2.066666666666667,
+      "hombre": 1.8666666666666667
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 76_01 10–263, ella 76_02 176–479. A mano, dedos, cara, brazos, torso y mirada.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "caer_de_espaldas",
+    "titulo": "Caer de espaldas",
+    "grupo": "Recibir",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.7,
+      "hombre": 1.8333333333333333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Claves por apoyos. Referencias de proporciones y clavículas de CMU / CGSpeed, él 90_17 274–575, ella 90_16 297–569.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "caer_de_frente",
+    "titulo": "Caer de frente",
+    "grupo": "Recibir",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.6166666666666667,
+      "hombre": 1.6666666666666667
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Claves por apoyos. Referencias de proporciones y clavículas de CMU / CGSpeed, él 90_18 12–266, ella 90_18 29–308.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "levantarse_de_espaldas",
+    "titulo": "Levantarse de espaldas",
+    "grupo": "Recibir",
+    "bucle": false,
+    "segundos": {
+      "mujer": 3.466666666666667,
+      "hombre": 3.7666666666666666
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 139_18 129–653, ella 140_08 277–718. A mano, dedos, cara, apoyos.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "levantarse_boca_abajo",
+    "titulo": "Levantarse boca abajo",
+    "grupo": "Recibir",
+    "bucle": false,
+    "segundos": {
+      "mujer": 3.4,
+      "hombre": 3.7
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 140_01 125–625, ella 139_16 87–531. A mano, dedos, cara, apoyos.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "sacar_la_pistola",
+    "titulo": "Sacar la pistola",
+    "grupo": "Arma",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.3666666666666667,
+      "hombre": 1.45
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 139_05 48–253 + 77_03 60–221, ella 139_05 401–195 + 76_01 616–808. A mano, dedos, cara, brazos, torso, mirada y arma.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "apuntar",
+    "titulo": "Apuntar",
+    "grupo": "Arma",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.2333333333333334,
+      "hombre": 1.55
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 79_96 54–247 + 77_03 18–221, ella 80_03 21–182 + 139_14 485–699. A mano, dedos, cara, brazos, torso, mirada y arma.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "disparar",
+    "titulo": "Disparar",
+    "grupo": "Arma",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.1333333333333333,
+      "hombre": 1.15
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 80_03 148–294 + 76_01 600–755, ella 79_96 244–408 + 77_03 99–207. A mano, dedos, cara, brazos, torso, mirada y arma, retroceso. Ramon 80_03 296–461 + 76_01 600–755. Carmen 79_96 168–323 + 77_03 99–207.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "recargar",
+    "titulo": "Recargar",
+    "grupo": "Arma",
+    "bucle": false,
+    "segundos": {
+      "mujer": 2.55,
+      "hombre": 2.5166666666666666
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 79_96 120–509 + 76_02 179–492, ella 80_03 231–612 + 139_14 485–699. A mano, dedos, cara, brazos, torso, mirada y arma, cargador y mirada.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "guardar_la_pistola",
+    "titulo": "Guardar la pistola",
+    "grupo": "Arma",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.55,
+      "hombre": 1.5833333333333333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 139_05 239–36 + 77_03 220–51, ella 139_05 194–394 + 76_01 807–607. A mano, dedos, cara, brazos, torso, mirada y arma.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "asomarse_y_cubrirse",
+    "titulo": "Asomarse y cubrirse",
+    "grupo": "Arma",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.65,
+      "hombre": 1.7666666666666666
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 139_14 342–524, ella 139_14 613–794. A mano, dedos, cara, brazos, torso, mirada y arma, regreso por el mismo paso.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "sacar_el_bate",
+    "titulo": "Sacar el bate",
+    "grupo": "Bate",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.8,
+      "hombre": 1.9833333333333334
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 124_07 50–304 + 77_03 38–272, ella 124_07 750–972 + 76_02 136–343. A mano, dedos, cara, brazos, muñecas y cierre de las manos sobre el bate, extracción completa.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "guardia_con_bate",
+    "titulo": "Guardia con bate",
+    "grupo": "Bate",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.9333333333333333,
+      "hombre": 1.8833333333333333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 124_07 98–308 + 124_07 197–337, ella 124_07 736–984 + 76_03 707–916. A mano, dedos, cara, brazos, muñecas y cierre de las manos sobre el bate.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "batazo_lateral",
+    "titulo": "Batazo lateral",
+    "grupo": "Bate",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.6333333333333333,
+      "hombre": 1.75
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 124_07 210–430, ella 124_07 842–1060. A mano, dedos, cara, brazos, muñecas y cierre de las manos sobre el bate.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "batazo_de_arriba",
+    "titulo": "Batazo de arriba",
+    "grupo": "Bate",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.3,
+      "hombre": 1.5833333333333333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 79_01 247–431 + 77_03 61–225, ella 80_71 651–809 + 135_09 202–340. A mano, dedos, cara, brazos, muñecas y cierre de las manos sobre el bate.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "parar_con_el_bate",
+    "titulo": "Parar con el bate",
+    "grupo": "Bate",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.95,
+      "hombre": 1.7833333333333334
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 124_08 112–339, ella 124_08 415–689 + 76_02 242–508. A mano, dedos, cara, brazos, muñecas y cierre de las manos sobre el bate.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "encararse",
+    "titulo": "Encararse",
+    "grupo": "Tensión",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.9666666666666666,
+      "hombre": 1.9
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 76_01 246–12, ella 76_02 491–180. A mano, dedos, cara, brazos, torso y mirada.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "amenazar_con_el_dedo",
+    "titulo": "Amenazar con el dedo",
+    "grupo": "Tensión",
+    "bucle": false,
+    "segundos": {
+      "mujer": 2.15,
+      "hombre": 2.683333333333333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 19_10 139–534, ella 18_10 1209–1490. A mano, dedos, cara, brazo activo.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "levantar_las_manos",
+    "titulo": "Levantar las manos",
+    "grupo": "Tensión",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.9166666666666667,
+      "hombre": 2.2
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 77_03 65–360, ella 76_01 60–272. A mano, dedos, cara, brazos, torso y mirada.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "reducir_y_esposar",
+    "titulo": "Reducir y esposar",
+    "grupo": "Tensión",
+    "bucle": false,
+    "segundos": {
+      "mujer": 2.3,
+      "hombre": 2.466666666666667
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 19_05 90–368 + 77_03 14–205, ella 19_04 105–357 + 76_01 773–587. A mano, dedos, cara, brazos y contacto.",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "ser_esposado",
+    "titulo": "Ser esposado",
+    "grupo": "Tensión",
+    "bucle": false,
+    "segundos": {
+      "mujer": 2.3,
+      "hombre": 2.466666666666667
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "CMU / CGSpeed, él 18_05 90–368 + 77_03 14–205, ella 18_04 105–357 + 76_01 773–587. A mano, dedos, cara, brazos y contacto.",
+    "mujer": true,
+    "hombre": true
+  }
+]

@@ -1,0 +1,232 @@
+diff --git a/crates/face-core/src/eyes.rs b/crates/face-core/src/eyes.rs
+index 9b9f27b..7955438 100644
+--- a/crates/face-core/src/eyes.rs
++++ b/crates/face-core/src/eyes.rs
+@@ -450,6 +450,10 @@ impl EyeTopology {
+         }
+     }
+ 
++    pub fn pestanas(&self) -> [Vec<usize>; 2] {
++        self.eyes.each_ref().map(|ojo| ojo.upper.spokes.iter().map(|&s| ojo.vertex(s,-1)).collect())
++    }
++
+     /// Lash-line darkening and wet-margin masks per model vertex.
+     pub fn surface_masks(&self, model: &Model) -> Vec<[f32; 2]> {
+         let mut masks = vec![[0f32; 2]; model.vertex_count];
+diff --git a/crates/face-core/src/face.rs b/crates/face-core/src/face.rs
+index 5a828c3..080d199 100644
+--- a/crates/face-core/src/face.rs
++++ b/crates/face-core/src/face.rs
+@@ -422,6 +422,25 @@ impl FaceGenerator {
+         self.build(profile, expression, gaze, detail, None).0
+     }
+ 
++    pub fn pestanas(&self) -> [Vec<usize>; 2] { self.eyes.pestanas() }
++
++    /// Calcular el gesto completo para respetar el contacto entre los labios y los párpados.
++    pub fn gesto(&self, perfil: &Profile, lista: &[(&str, f32)]) -> Vec<[f32;3]> {
++        let reposo = self.model.positions(perfil, Expression::Neutral);
++        let mut mezcla = Muscles::default();
++        for &(nombre, peso) in lista {
++            mezcla = mezcla.with(nombre, peso.into()).expect("músculo");
++        }
++        let mut cara = self.model.positions(perfil, Expression::Own(mezcla));
++        let giro = match lista[0].0 {
++            "eyes_look_left_l" => [18.,0.], "eyes_look_right_l" => [-18.,0.],
++            "eyes_look_up_l" => [0.,12.], "eyes_look_down_l" => [0.,-15.],
++            _ => [0.,0.],
++        };
++        if giro != [0.,0.] { self.eyes.turn(&mut cara,giro); }
++        cara.into_iter().zip(reposo).map(|(a,b)| crate::math::narrow(sub(a,b))).collect()
++    }
++
+     /// What every muscle does to the head of a player, from a neutral face: the
+     /// shapes that a game mixes so that somebody blinks, speaks or laughs. The
+     /// lids of everybody close as far as their eyes are open.
+diff --git a/crates/face-core/src/lib.rs b/crates/face-core/src/lib.rs
+index 7546d3b..1328748 100644
+--- a/crates/face-core/src/lib.rs
++++ b/crates/face-core/src/lib.rs
+@@ -49,7 +49,7 @@ pub use growth::{ADULT, CITIZEN_AGES};
+ pub use hair::{HEAD_CENTER, Part, Parting};
+ pub use math::{cloth_color, srgb_to_linear};
+ pub use mesh::{Detail, Mesh, REDUCED_FRACTION, StrandMesh, StrandVertex};
+-pub use model::{Identity, smooth_normals};
++pub use model::{Identity, Retoque, retocar, smooth_normals};
+ pub use moves::Muscles;
+ pub use outfit::{BUST_SEGMENTS, Bust, Glasses};
+ pub use physique::{Measure, Physique};
+diff --git a/crates/face-core/src/model.rs b/crates/face-core/src/model.rs
+index 1c3f33c..709d406 100644
+--- a/crates/face-core/src/model.rs
++++ b/crates/face-core/src/model.rs
+@@ -39,6 +39,31 @@ const MEASURE_LIMIT: f64 = 1.9;
+ 
+ type Targets = &'static [(&'static str, f64)];
+ 
++/// Retoques a mano de una cara (añadido nuestro), por su semilla.
++#[derive(Clone, Debug)]
++pub struct Retoque {
++    /// Medidas fijadas, en desviaciones típicas: mandan sobre las del azar.
++    pub medidas: Vec<(&'static str, f64)>,
++    /// Cuánto queda de lo que el azar aparta de una cara media: 1 es todo.
++    pub azar: f64,
++    /// Cuánto crece el ojo entero, con sus párpados: 1 es nada.
++    pub ojos: f64,
++}
++
++static RETOQUES: std::sync::RwLock<Vec<(u32, Retoque)>> = std::sync::RwLock::new(Vec::new());
++
++/// Retoca todas las caras de una semilla desde ahora.
++pub fn retocar(seed: u32, retoque: Retoque) {
++    let mut todos = RETOQUES.write().expect("retoques");
++    todos.retain(|(una, _)| *una != seed);
++    todos.push((seed, retoque));
++}
++
++fn retoque(profile: &Profile) -> Option<Retoque> {
++    let todos = RETOQUES.read().expect("retoques");
++    todos.iter().find(|(una, _)| *una == profile.seed()).map(|(_, r)| r.clone())
++}
++
+ /// Target z-scores of measured features per label value.
+ fn label_targets(feature: Feature, value: u32) -> Targets {
+     let table: &[Targets] = match feature {
+@@ -637,6 +662,10 @@ impl Model {
+                 .map(|_| normal(&mut random).clamp(-PRIOR_LIMIT, PRIOR_LIMIT));
+             coefficients.extend(more);
+         }
++        let retoque = retoque(profile);
++        if let Some(retoque) = &retoque {
++            coefficients.iter_mut().for_each(|c| *c *= retoque.azar);
++        }
+         let prior = coefficients.clone();
+         coefficients.resize(self.head_count, 0.0);
+ 
+@@ -668,6 +697,7 @@ impl Model {
+                     let limit = natural.abs().max(TARGET_LIMIT);
+                     return (natural + target.value).clamp(-limit, limit) - natural;
+                 }
++                let noise = if retoque.is_some() { 0.0 } else { noise };
+                 target.value + TARGET_TAU * noise - natural
+             })
+             .collect();
+@@ -736,6 +766,10 @@ impl Model {
+                 }
+             }
+             distinguish(profile, &mut targets);
++            for (feature, value) in retoque(profile).into_iter().flat_map(|r| r.medidas) {
++                targets.retain(|t| t.feature != feature);
++                targets.push(Target { feature, value, added: false, sources: String::new() });
++            }
+             self.condition(profile, &targets)
+         };
+         let local = [
+@@ -892,8 +926,30 @@ impl Model {
+             }
+             self.keep_inside(&mut positions);
+         }
++        if let Some(retoque) = retoque(profile) {
++            self.agrandar_ojos(retoque.ojos, &mut positions);
++        }
+         positions
+     }
++
++    /// Crecen el globo, los párpados y las pestañas a la vez, y se funde con el pómulo y la ceja.
++    fn agrandar_ojos(&self, cuanto: f64, positions: &mut [Vec3]) {
++        let template: Vec<Vec3> = self.template.iter().map(|&p| wide(p)).collect();
++        for eye in self.eyeballs() {
++            let middle = |points: &[Vec3]| {
++                let sum = eye.ball.iter().fold([0.0; 3], |sum, &v| add(sum, points[v]));
++                scale(sum, 1.0 / eye.ball.len() as f64)
++            };
++            let (before, now) = (middle(&template), middle(positions));
++            for (position, &usual) in positions.iter_mut().zip(&template) {
++                let away = length(sub(usual, before));
++                let grow = (cuanto - 1.0) * (1.0 - smoothstep(0.018, 0.034, away));
++                // Hacia delante, la mitad: que no salten.
++                let step = scale(sub(*position, now), grow);
++                *position = add(*position, [step[0], step[1], 0.5 * step[2]]);
++            }
++        }
++    }
+ }
+ 
+ impl Model {
+@@ -940,7 +996,7 @@ impl Model {
+                 _ => 0.0,
+             };
+             let brow = movement.name.contains("brow");
+-            let lean = if brow { above } else { below };
++            let lean = if brow { above } else { below * 0.04 };
+             movement.apply(muscles.amount(index) * (1.0 + lean * side), positions);
+         }
+     }
+diff --git a/crates/face-render/shaders/mesh.frag b/crates/face-render/shaders/mesh.frag
+index 737fae6..b0fef31 100644
+--- a/crates/face-render/shaders/mesh.frag
++++ b/crates/face-render/shaders/mesh.frag
+@@ -1510,7 +1510,7 @@ void main() {
+       mucosa = mix(mucosa, albedo, 0.5 * (1.0 - uSkinLightness));
+       albedo = mix(albedo, mucosa * (0.92 + 0.16 * noise3(vObject * 3200.0)), wet * 0.85 * (1.0 - 0.55 * upperLid));
+       normal = safeNormalize(normal + (vec3(noise3(vObject * 2600.0), noise3(vObject * 2600.0 + 17.0), noise3(vObject * 2600.0 + 31.0)) - 0.5) * 0.5 * caruncle, normal);
+-      roughness = mix(roughness, 0.2, wet);
++      roughness = mix(roughness, 0.76, wet);
+       cavity *= 1.0 - wet;
+       // The visible waterline faces the opening: the coarse per-vertex bake
+       // over-darkens it next to the eyeball.
+@@ -1520,8 +1520,9 @@ void main() {
+     albedo = mix(albedo, albedo * 0.42 + uLashRoot * 0.3, clamp(vEyeMask.x, 0.0, 1.0) * mix(0.6, 0.9, uSkinDetail2.z));
+     // Real lips end in a line, not in a blur.
+     float vermilion = smoothstep(0.15, 0.85, vA.x);
+-    if (uSkinDetail2.z > 0.5) vermilion = smoothstep(0.26, 0.66, vA.x + 0.04 * (noise3(vTemplate * 900.0) - 0.5) + lipBow());
+-    albedo = mix(albedo, uLip, vermilion);
++    if (uSkinDetail2.z > 0.5) vermilion = smoothstep(0.08, 0.94, vA.x + 0.04 * (noise3(vTemplate * 900.0) - 0.5) + lipBow());
++    albedo = mix(albedo, uLip, vermilion * 0.86);
++    albedo *= 1.0 - 0.26 * crease.x;
+     roughness = mix(roughness, 0.44, vA.x);
+     albedo = mix(albedo, vec3(0.28, 0.07, 0.07), vA.y);
+     if (uSkinDetail2.z > 0.5) {
+@@ -1595,6 +1596,9 @@ void main() {
+     vec2 facialHair = clamp(vFacialHair, 0.0, 1.0);
+ #else
+     vec2 facialHair = clamp(vFacialHair, 0.0, 1.0) * (1.0 - scarHere);
++#endif
++#ifdef BAKE
++    facialHair.y = 0.0;
+ #endif
+     if (facialHair.x + facialHair.y > 0.0) {
+       float footprint = max(length(dFdx(vObject)), length(dFdy(vObject)));
+@@ -1675,7 +1679,7 @@ void main() {
+     float footprint = max(length(dFdx(vObject)), length(dFdy(vObject)));
+     vec3 irisCenter = uIrisCenters[eye];
+     vec3 irisNormal = uIrisNormals[eye].xyz;
+-    float irisRadius = uIrisNormals[eye].w;
++    float irisRadius = uIrisNormals[eye].w * 1.065;
+     vec3 irisPoint;
+     bool refracted = refractedIrisPoint(eye, vObject, irisPoint);
+     vec3 fromIris = vObject - irisCenter;
+@@ -1722,7 +1726,10 @@ void main() {
+       albedo *= mix(1.0, 1.22 - 0.42 * smoothstep(-0.8, 0.8, height), iris * (1.0 - pupil));
+     }
+     // The tear film and cornea (glass pass) carry the sharp reflections.
+-    roughness = 0.5;
++    // Reflejo de ventana en el atlas para el motor sin capa de córnea.
++    vec2 reflejo = planar.xy / irisRadius;
++    albedo = mix(albedo, vec3(0.98), 1.0 - smoothstep(0.09,0.19,length(reflejo-vec2(-0.3,0.29))));
++    roughness = 0.24;
+     f0 = 0.012;
+     specularWeight = 0.4 * (1.0 - iris);
+     wrap = 0.12;
+@@ -2656,6 +2663,11 @@ void main() {
+ #ifdef BAKE
+   // Always so: the compiler wants a way to the rest.
+   if (uComponent >= 0) {
++    if (uComponent == 0) {
++      roughness = mix(roughness, 0.83, clamp(vA.x + vA.y + lipInside, 0.0, 1.0));
++      albedo *= mix(vec3(1.0), vec3(1.03,0.70,0.72), vA.x);
++    }
++    if (uComponent == 2 || uComponent == 3) albedo *= 0.45;
+     vec3 own = mix(albedo, metalColor, metal) * occlusion;
+     if (any(isnan(own)) || any(isinf(own))) own = uSkin;
+     vec3 across = cross(vViewNormal, vTangent.xyz) * vTangent.w;

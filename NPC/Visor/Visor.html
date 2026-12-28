@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Azahar · La plaza</title>
+<style>
+*{box-sizing:border-box}
+:root{--m:clamp(12px,2.4vw,36px);--oro:#ffcf88;--velo:rgba(22,25,26,.86);color-scheme:dark;font:14px system-ui;color:#fff9ed}
+body{margin:0;overflow:hidden;background:#191c1e;user-select:none}
+canvas{display:block;touch-action:none;width:100%;height:100%}
+header,footer,.fila,.barra,.centro{display:flex;align-items:center;gap:6px}
+header,footer{position:absolute;left:var(--m);right:var(--m);pointer-events:none;justify-content:space-between}
+header{top:var(--m)}footer{bottom:var(--m);align-items:end}
+header>*,footer>*{pointer-events:auto}
+.barra,aside,.placa{background:var(--velo);border:1px solid #fff3;border-radius:20px;box-shadow:0 6px 26px #24170825;backdrop-filter:blur(16px);padding:5px}
+.barra{border-radius:40px;gap:1px}
+.marca{display:flex;align-items:center;gap:11px;font:italic 600 30px Georgia;letter-spacing:-1px;text-shadow:0 1px 9px #281804;pointer-events:none}
+.marca svg{width:37px;height:37px;color:var(--oro);filter:drop-shadow(0 1px 6px #0005)}
+button,select{border:0;background:transparent;color:inherit;font:600 13px system-ui;padding:0 14px;cursor:pointer;border-radius:30px;min-height:39px;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;transition:box-shadow .15s}
+option,optgroup{background:#282828;color:white}
+button:hover,select:hover{background:#fff2}
+.activo,button.activo:hover{color:#2c231a;background:var(--oro)}
+svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.centro{position:absolute;left:50%;transform:translateX(-50%)}
+#calidad{max-width:118px}
+aside{position:absolute;left:var(--m);top:calc(var(--m) + 70px);padding:18px;width:272px;max-height:calc(100dvh - 200px);overflow:auto}
+h2{font:26px Georgia;margin:4px 0}
+small{font-size:11px;font-weight:650;letter-spacing:1.6px;text-transform:uppercase;color:var(--oro)}
+p{line-height:1.5;color:#f7ecdd;margin:10px 0 16px}
+#cerrar{float:right;padding:8px}
+#temas,.rejilla{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:8px}
+#temas button,.rejilla button,#catalogo select{background:#fff1;padding:0 6px}
+#temas button:hover,.rejilla button:hover,#catalogo .activo{background:var(--oro);color:#251f18}
+#seguir,#catalogo select{width:100%}
+#catalogo select{margin:7px 0 14px;padding:0 12px}
+#catalogo .barra{background:#0003;justify-content:center;margin-top:12px}
+#catalogo .barra button{flex:1;padding:0 8px}
+#reproductor{bottom:var(--m)}
+input{width:115px;accent-color:var(--oro)}
+output{min-width:50px;font-weight:bold;color:var(--oro)}
+#actitudes{bottom:calc(var(--m) + 62px)}
+#ayuda,#aviso{bottom:calc(var(--m) + 126px);padding:9px 16px;font-size:13px;text-align:center;white-space:nowrap}
+#aviso{bottom:calc(var(--m) + 64px)}
+.voz{position:absolute;transform:translate(-50%,-100%);background:#121417e8;padding:8px 14px;border-radius:12px;max-width:min(290px,62vw);width:max-content;pointer-events:none;text-align:center;font-size:15px}
+.voz:after{content:'';position:absolute;top:100%;left:50%;border:5px solid transparent;border-top-color:#121417e8}
+#carga{position:fixed;inset:0;background:radial-gradient(ellipse at 50% 110%,#885438,#282927 68%);display:grid;place-content:center;text-align:center;z-index:5}
+#carga .marca{font-size:50px;justify-content:center}progress{accent-color:var(--oro);width:240px;height:5px;margin:18px auto}
+#palanca{position:absolute;bottom:140px;left:32px;width:90px;height:90px;touch-action:none;border:1px solid #fff7;border-radius:50%;background:#0004}
+#palanca i{display:block;margin:25px;border-radius:50%;width:38px;height:38px;background:#fffd}
+[hidden]{display:none!important}
+@media(min-width:901px) and (pointer:fine){#palanca{display:none}}
+@media(max-width:900px){
+:root{--m:10px}button,select{font-size:12px;padding:0 9px;gap:5px;min-height:35px}
+.marca{font-size:23px;gap:4px}.marca svg{width:27px}
+footer{flex-direction:column;align-items:center}#actitudes{bottom:114px}#ayuda{bottom:164px}#aviso{bottom:116px}
+aside{top:65px;width:230px;padding:12px;max-height:calc(100dvh - 186px)}
+#catalogo{max-height:calc(100dvh - 140px)}
+#reproductor input{width:80px}}
+@media(max-width:620px){
+header .marca,.barra span.largo{display:none}header .centro{position:static;transform:none}
+#calidad{width:94px}#sucesos button{flex-direction:column;font-size:10px;gap:2px;min-width:51px;height:44px}
+#catalogo{top:auto;bottom:66px;left:50%;transform:translateX(-50%);width:min(360px,96vw);padding:9px}
+#catalogo small{display:none}#catalogo select{margin:0 0 4px;min-height:31px}
+#catalogo .barra,.rejilla{margin-top:3px}#catalogo button{min-height:32px}
+#ficha{bottom:122px;top:auto}#palanca{bottom:210px}#ayuda{bottom:177px;font-size:11px}
+#actitudes{bottom:125px}#actitudes button{padding:0 6px}#aviso{bottom:130px}}
+@media(max-height:500px) and (min-width:621px){#ayuda,.marca{display:none}#catalogo,aside{top:60px;max-height:calc(100dvh - 118px)}footer{flex-direction:row;align-items:end}#actitudes{bottom:65px}}
+@media(min-width:621px) and (max-width:710px){footer button{padding:0 6px}header .barra:last-child{margin-left:auto}}
+@media(max-height:440px){header{top:5px}header .barra{padding:2px}.voz{font-size:clamp(10px,2.8vh,12px);padding:4px 7px;max-width:45vw}}
+@media(max-height:440px) and (min-width:460px) and (max-width:620px){footer{flex-direction:row;align-items:end}#camaras button{padding:0 6px}#camaras svg,#ayuda{display:none}#sucesos button{min-width:46px;padding:0 4px;height:37px}#actitudes{bottom:65px}#ficha{bottom:67px;max-height:calc(100dvh - 130px)}}
+#planos button{padding:0 6px;flex:1}
+#catalogo #familia{margin:0 0 6px}
+#catalogo #con{margin:0;min-width:0}
+#reparto{margin-bottom:5px}
+#con:disabled{opacity:.5}
+#catalogo.accion small{display:none}
+#catalogo.accion select{margin:0 0 6px}
+@media(max-width:620px){
+ #catalogo.accion{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+ #catalogo.accion>*{min-width:0;margin:0}
+ #catalogo.accion :is(#familia,#reparto,.rejilla,#planos){grid-column:span 2;margin:0}
+ #catalogo.accion #clipAccion{grid-column:span 2}
+ #catalogo.accion #quien{grid-column:span 2}
+}
+</style>
+<body>
+<canvas id="vista"></canvas>
+<div id="voces"></div>
+<header>
+<div class="marca"><svg viewBox="0 0 40 40"><path d="M4 23h32M8 28h24M14 33h12M11 23a9 9 0 0 1 18 0M20 3v6M7 9l4 4M33 9l-4 4M2 16l4 2M38 16l-4 2"/></svg>Azahar</div>
+<nav class="barra centro" id="modos"><button class="activo">Calle</button><button>Movimientos</button></nav>
+<div class="barra"><select aria-label="Calidad de imagen" id="calidad"><option value="0">Auto</option><option value="1">Baja</option><option value="2">Media</option><option value="3">Alta</option></select><button id="pantalla" title="Pantalla completa" aria-label="Pantalla completa"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button></div>
+</header>
+<section id="calle">
+<aside id="ficha" hidden><button id="cerrar" aria-label="Cerrar">✕</button><small id="oficio"></small><h2 id="nombre"></h2><p id="explica"></p><button id="seguir" class="activo">Seguir</button><div id="temas"><button>Saludar</button><button>¿Qué haces?</button><button>¿Has visto algo?</button><button>Despedirse</button></div></aside>
+<footer>
+<div class="barra" id="camaras">
+<button class="activo"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="11" ry="5" transform="rotate(-32 12 12)"/><circle cx="12" cy="12" r="2"/></svg>Órbita</button>
+<button><svg viewBox="0 0 24 24"><rect x="2" y="6" width="13" height="12" rx="3"/><path d="m15 10 7-4v12l-7-4"/></svg>Cine</button>
+<button><svg viewBox="0 0 24 24"><circle cx="13" cy="4" r="2"/><path d="m5 14 2-5 5-2 4 5 4 1m-8-6-2 8-5 6m5-7 5 2 2 6"/></svg>A pie</button>
+</div>
+<div class="barra" id="sucesos">
+<button><svg viewBox="0 0 24 24"><path d="M3 9v6m5-10v14m4-17v20m4-15v10m5-8v6"/></svg>Ruido</button>
+<button><svg viewBox="0 0 24 24"><path d="m14 2-11 12h8l-1 8 11-13h-8z"/></svg>Golpe</button>
+<button><svg viewBox="0 0 24 24"><path d="M5 8h14l2 13H3zM9 10V6a3 3 0 0 1 6 0v4"/></svg>Robo</button>
+<button><svg viewBox="0 0 24 24"><path d="M5 14a4 4 0 0 1 0-8 6 6 0 0 1 11 1 4 4 0 0 1 2 8M9 13l-2 5m6-4-3 7m6-4-2 5"/></svg>Lluvia</button>
+<button><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>Escampa</button>
+</div>
+</footer>
+<div id="pie" hidden><div id="palanca"><i></i></div><div class="barra centro" id="actitudes"><button class="activo">Normal</button><button>Saludar</button><button>Amenazar</button><button>Manos arriba</button></div><div class="placa centro" id="ayuda">WASD · Mayús para correr · Arrastra para mirar</div></div>
+<div class="placa centro" hidden id="aviso"></div>
+</section>
+<section id="movimientos" hidden>
+<aside id="catalogo">
+<div class="barra" id="familia"><button class="activo">Cotidianos</button><button>Acción</button></div>
+<select hidden id="clipAccion" aria-label="Acción"></select><select id="clip" aria-label="Movimiento"></select>
+<small>Intérprete</small><select id="quien" aria-label="Intérprete"></select>
+<div class="rejilla" id="reparto" hidden><button id="pareja">Con pareja</button><select id="con" aria-label="Pareja"></select></div>
+<div class="rejilla"><button id="comparar">Comparar</button><button id="huesos">Esqueleto</button></div>
+<div class="barra" id="planos"><button class="activo">Frente</button><button>Lado</button><button>Cara</button><button>Manos</button></div>
+</aside>
+<div id="reproductor" class="barra centro">
+<button id="pausa" aria-label="Pausa">Ⅱ</button><button id="paso" aria-label="Un fotograma" title="Un fotograma">▸│</button>
+<input aria-label="Velocidad" id="velocidad" type="range" min=".25" max="1.5" step=".05" value="1"><output>1 ×</output></div>
+</section>
+<div id="carga"><div class="marca">Azahar</div><progress value="0" max="14"></progress><small id="estado">Preparando la plaza</small></div>
+<script src="Visor.js"></script>
+</body></html>

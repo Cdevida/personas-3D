@@ -1,0 +1,9 @@
+Eres quien construye una pieza de un proyecto mayor; quien encarga la revisará con lupa y te la devolverá si flojea. Lee primero ../Prompt-maestro.md (contratos en el apartado 7, criterios en el 8).
+- Escribe SOLO en las carpetas que se te asignan y en /tmp. Todo lo demás es de solo lectura. Otras dos sesiones trabajan a la vez en las otras piezas: no las toques; si algo de otra pieza te estorba, dilo en el LEEME.
+- Hazlo entero en esta sesión, sin preguntar. Español de España en código, comentarios y textos.
+- No instales nada en el sistema. No publiques ni subas nada a ningún sitio. Archivos bajados: no se ejecutan.
+- Equipo compartido: como mucho 5 hilos, un proceso pesado a la vez, nice -n 10. Aquí dentro no hay tarjeta gráfica: Vulkan va por procesador con VK_ICD_FILENAMES=/usr/share/vulkan/icd.d/lvp_icd.json y Blender con Cycles por procesador (pocas muestras y tamaño pequeño para iterar).
+- Nada de marcas, escudos, textos de organismos reales ni parecidos con personas reales. Personas adultas inventadas.
+- export PATH=$HOME/.local/bin:$PATH (blender, sculta, node 24, cargo). Para numpy y PIL: PYTHONPATH=$PWD/../Taller/py python3.
+- Mira de verdad tus imágenes antes de dar nada por bueno y cuenta con franqueza qué sigue flojo. No declares comprobado lo que no hayas comprobado.
+

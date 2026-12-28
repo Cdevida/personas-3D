@@ -1,0 +1,954 @@
+[
+  {
+    "nombre": "agacharse",
+    "titulo": "Agacharse",
+    "grupo": "Cotidianos",
+    "bucle": true,
+    "segundos": {
+      "mujer": 9.9333,
+      "hombre": 6.8667
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "andar",
+    "titulo": "Andar",
+    "grupo": "Andar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 1.2333,
+      "hombre": 1.0667
+    },
+    "velocidad": {
+      "mujer": 1.2946,
+      "hombre": 1.4023
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "andar_2",
+    "titulo": "Andar con paso corto",
+    "grupo": "Andar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 1.2,
+      "hombre": 1.2
+    },
+    "velocidad": {
+      "mujer": 1.2138,
+      "hombre": 1.0117
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "andar_3",
+    "titulo": "Andar con paso largo",
+    "grupo": "Andar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 1.2333,
+      "hombre": 1.0667
+    },
+    "velocidad": {
+      "mujer": 1.3221,
+      "hombre": 1.3483
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "andar_con_aplomo",
+    "titulo": "Andar con aplomo",
+    "grupo": "Andar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 1.3333,
+      "hombre": 1.2667
+    },
+    "velocidad": {
+      "mujer": 0.8797,
+      "hombre": 1.048
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "andar_deprisa",
+    "titulo": "Andar deprisa",
+    "grupo": "Andar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 1.0333,
+      "hombre": 1.0667
+    },
+    "velocidad": {
+      "mujer": 1.5306,
+      "hombre": 1.4953
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "andar_despacio",
+    "titulo": "Andar despacio",
+    "grupo": "Andar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 1.5,
+      "hombre": 1.4667
+    },
+    "velocidad": {
+      "mujer": 0.8873,
+      "hombre": 0.821
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "andar_dolorido",
+    "titulo": "Andar dolorido",
+    "grupo": "Andar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 1.0333,
+      "hombre": 2.5333
+    },
+    "velocidad": {
+      "mujer": 1.3048,
+      "hombre": 0.713
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "andar_ebrio",
+    "titulo": "Andar ebrio",
+    "grupo": "Andar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 1.3,
+      "hombre": 2.5
+    },
+    "velocidad": {
+      "mujer": 0.9044,
+      "hombre": 0.8162
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "aplaudir",
+    "titulo": "Aplaudir",
+    "grupo": "Hablar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 15.9333,
+      "hombre": 7
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "arrancar_a_andar",
+    "titulo": "Arrancar a andar",
+    "grupo": "Andar",
+    "bucle": false,
+    "segundos": {
+      "mujer": 0.9333,
+      "hombre": 0.9667
+    },
+    "velocidad": {
+      "mujer": 0.8231,
+      "hombre": 0.628
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "arrancar_a_correr",
+    "titulo": "Arrancar a correr",
+    "grupo": "Correr",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.0667,
+      "hombre": 0.6333
+    },
+    "velocidad": {
+      "mujer": 0.8682,
+      "hombre": 0.9029
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "asentir",
+    "titulo": "Asentir",
+    "grupo": "Hablar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 2.0333,
+      "hombre": 3.7
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "beber",
+    "titulo": "Beber",
+    "grupo": "Cotidianos",
+    "bucle": true,
+    "segundos": {
+      "mujer": 11.9,
+      "hombre": 35
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "bostezar",
+    "titulo": "Bostezar",
+    "grupo": "Cotidianos",
+    "bucle": true,
+    "segundos": {
+      "mujer": 6.4667,
+      "hombre": 9.2333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "cambiar_el_peso",
+    "titulo": "Cambiar el peso",
+    "grupo": "En reposo",
+    "bucle": true,
+    "segundos": {
+      "mujer": 30.3333,
+      "hombre": 37
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "correr",
+    "titulo": "Correr",
+    "grupo": "Correr",
+    "bucle": true,
+    "segundos": {
+      "mujer": 0.8333,
+      "hombre": 0.7667
+    },
+    "velocidad": {
+      "mujer": 3.1573,
+      "hombre": 3.0746
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "correr_deprisa",
+    "titulo": "Correr deprisa",
+    "grupo": "Correr",
+    "bucle": true,
+    "segundos": {
+      "mujer": 0.7,
+      "hombre": 0.6
+    },
+    "velocidad": {
+      "mujer": 5.3787,
+      "hombre": 5.8393
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "correr_herido",
+    "titulo": "Correr herido",
+    "grupo": "Correr",
+    "bucle": true,
+    "segundos": {
+      "mujer": 0.7667,
+      "hombre": 0.6667
+    },
+    "velocidad": {
+      "mujer": 2.6606,
+      "hombre": 3.4518
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "de_andar_a_correr",
+    "titulo": "De andar a correr",
+    "grupo": "Correr",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.9667,
+      "hombre": 0.9333
+    },
+    "velocidad": {
+      "mujer": 2.0591,
+      "hombre": 1.756
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "de_correr_a_andar",
+    "titulo": "De correr a andar",
+    "grupo": "Correr",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.7667,
+      "hombre": 0.8
+    },
+    "velocidad": {
+      "mujer": 2.4506,
+      "hombre": 2.6098
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "encogerse_de_hombros",
+    "titulo": "Encogerse de hombros",
+    "grupo": "Hablar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 1.8333,
+      "hombre": 1.8333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "escribir_en_el_movil",
+    "titulo": "Escribir en el móvil",
+    "grupo": "Cotidianos",
+    "bucle": true,
+    "segundos": {
+      "mujer": 20.5333,
+      "hombre": 34.4667
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "escuchar",
+    "titulo": "Escuchar",
+    "grupo": "Hablar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 21.4333,
+      "hombre": 32.5333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "esperar",
+    "titulo": "Esperar",
+    "grupo": "En reposo",
+    "bucle": true,
+    "segundos": {
+      "mujer": 47.5,
+      "hombre": 47
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "estirar_los_brazos",
+    "titulo": "Estirar los brazos",
+    "grupo": "Cotidianos",
+    "bucle": true,
+    "segundos": {
+      "mujer": 7.3,
+      "hombre": 6.6333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "frenar",
+    "titulo": "Frenar",
+    "grupo": "Correr",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.6667,
+      "hombre": 1.2667
+    },
+    "velocidad": {
+      "mujer": 1.8387,
+      "hombre": 1.2847
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "hablar",
+    "titulo": "Hablar",
+    "grupo": "Hablar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 27.3333,
+      "hombre": 35.5667
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "hablar_alterado",
+    "titulo": "Hablar alterado",
+    "grupo": "Hablar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 29.0333,
+      "hombre": 26.5333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "hablar_relajado",
+    "titulo": "Hablar relajado",
+    "grupo": "Hablar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 27.5,
+      "hombre": 32.3333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "hacer_una_foto",
+    "titulo": "Hacer una foto",
+    "grupo": "Cotidianos",
+    "bucle": true,
+    "segundos": {
+      "mujer": 8.4333,
+      "hombre": 8.5
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "indicar_el_camino",
+    "titulo": "Indicar el camino",
+    "grupo": "Hablar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 14.1667,
+      "hombre": 25.1
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "inquieto",
+    "titulo": "Inquieto",
+    "grupo": "En reposo",
+    "bucle": true,
+    "segundos": {
+      "mujer": 46.1667,
+      "hombre": 30.9
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "llamar_a_la_puerta",
+    "titulo": "Llamar a la puerta",
+    "grupo": "Cotidianos",
+    "bucle": true,
+    "segundos": {
+      "mujer": 3.1667,
+      "hombre": 8
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "llamar_por_telefono",
+    "titulo": "Llamar por teléfono",
+    "grupo": "Cotidianos",
+    "bucle": true,
+    "segundos": {
+      "mujer": 31.9,
+      "hombre": 31.9
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "mirar_alrededor",
+    "titulo": "Mirar alrededor",
+    "grupo": "En reposo",
+    "bucle": true,
+    "segundos": {
+      "mujer": 4.4667,
+      "hombre": 4.6333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "negar",
+    "titulo": "Negar",
+    "grupo": "Hablar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 3.1667,
+      "hombre": 3
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "pararse",
+    "titulo": "Pararse",
+    "grupo": "Andar",
+    "bucle": false,
+    "segundos": {
+      "mujer": 1.7667,
+      "hombre": 2
+    },
+    "velocidad": {
+      "mujer": 0.3813,
+      "hombre": 0.6957
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "pasear",
+    "titulo": "Pasear",
+    "grupo": "Andar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 1.4,
+      "hombre": 1.5667
+    },
+    "velocidad": {
+      "mujer": 0.9263,
+      "hombre": 0.6932
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "pedir_calma",
+    "titulo": "Pedir calma",
+    "grupo": "Hablar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 30.8667,
+      "hombre": 36.5
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "pensar",
+    "titulo": "Pensar",
+    "grupo": "En reposo",
+    "bucle": true,
+    "segundos": {
+      "mujer": 9.4333,
+      "hombre": 13.5
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "rascarse_la_cabeza",
+    "titulo": "Rascarse la cabeza",
+    "grupo": "Cotidianos",
+    "bucle": true,
+    "segundos": {
+      "mujer": 4,
+      "hombre": 4.9667
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "reir",
+    "titulo": "Reír",
+    "grupo": "Hablar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 10.3333,
+      "hombre": 16.5667
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "reposo",
+    "titulo": "Reposo",
+    "grupo": "En reposo",
+    "bucle": true,
+    "segundos": {
+      "mujer": 15.5333,
+      "hombre": 11.6667
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "respirar",
+    "titulo": "Respirar",
+    "grupo": "En reposo",
+    "bucle": true,
+    "segundos": {
+      "mujer": 2.6667,
+      "hombre": 2.7333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "sacudirse_la_ropa",
+    "titulo": "Sacudirse la ropa",
+    "grupo": "Cotidianos",
+    "bucle": true,
+    "segundos": {
+      "mujer": 4.8,
+      "hombre": 5.5
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "saludar",
+    "titulo": "Saludar",
+    "grupo": "Hablar",
+    "bucle": true,
+    "segundos": {
+      "mujer": 5.5333,
+      "hombre": 2.8333
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "sentado",
+    "titulo": "Permanecer sentado",
+    "grupo": "Sentarse",
+    "bucle": true,
+    "segundos": {
+      "mujer": 33.2333,
+      "hombre": 36.1
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "sentado_mirando",
+    "titulo": "Mirar alrededor sentado",
+    "grupo": "Sentarse",
+    "bucle": true,
+    "segundos": {
+      "mujer": 7.1667,
+      "hombre": 8.6667
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "tocarse_el_pelo",
+    "titulo": "Tocarse el pelo",
+    "grupo": "Cotidianos",
+    "bucle": true,
+    "segundos": {
+      "mujer": 4.8333,
+      "hombre": 5
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "tomar_nota",
+    "titulo": "Tomar nota",
+    "grupo": "Cotidianos",
+    "bucle": true,
+    "segundos": {
+      "mujer": 8.6667,
+      "hombre": 10.0667
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "toser",
+    "titulo": "Toser",
+    "grupo": "Cotidianos",
+    "bucle": true,
+    "segundos": {
+      "mujer": 3.6667,
+      "hombre": 3.6667
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "trotar",
+    "titulo": "Trotar",
+    "grupo": "Correr",
+    "bucle": true,
+    "segundos": {
+      "mujer": 0.8333,
+      "hombre": 0.7667
+    },
+    "velocidad": {
+      "mujer": 2.2694,
+      "hombre": 2.4105
+    },
+    "origen": "Microsoft Rocketbox (MIT)",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "radio",
+    "titulo": "Hablar por radio",
+    "grupo": "Policía",
+    "bucle": false,
+    "segundos": {
+      "mujer": 3.4,
+      "hombre": 3.4
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Cinemática inversa de Cuerpo",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "alto",
+    "titulo": "Dar el alto",
+    "grupo": "Policía",
+    "bucle": false,
+    "segundos": {
+      "mujer": 3.4,
+      "hombre": 3.4
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Cinemática inversa de Cuerpo",
+    "mujer": true,
+    "hombre": true
+  },
+  {
+    "nombre": "manos_al_cinturon",
+    "titulo": "Manos al cinturón",
+    "grupo": "Policía",
+    "bucle": false,
+    "segundos": {
+      "mujer": 3.4,
+      "hombre": 3.4
+    },
+    "velocidad": {
+      "mujer": 0,
+      "hombre": 0
+    },
+    "origen": "Cinemática inversa de Cuerpo",
+    "mujer": true,
+    "hombre": true
+  }
+]
