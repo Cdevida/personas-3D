@@ -1,0 +1,53 @@
+"""Comparativas del GLB final sin alterar los originales del taller."""
+from PIL import Image,ImageOps
+from pathlib import Path
+import sys
+n=sys.argv[1]
+p=Path('Personajes',n)
+l=p/'laminas'
+d=p/'datos'
+def abre(f):return Image.open(f).convert('RGB')
+def junta(lista,horizontal=True):
+    lista=list(lista)
+    if not horizontal:return junta([i.transpose(Image.Transpose.TRANSPOSE) for i in lista]).transpose(Image.Transpose.TRANSPOSE)
+    alto=max(i.height for i in lista)
+    lista=[i.resize((round(i.width*alto/i.height),alto),Image.Resampling.LANCZOS) for i in lista]
+    a=Image.new('RGB',(sum(i.width for i in lista),alto))
+    x=0
+    for i in lista:a.paste(i,(x,0));x+=i.width
+    return a
+def guarda(i,s):i.save(l/(s+'.jpg'),quality=96,subsampling=0)
+def celda(i,j,k):
+    x=600*j;y=618*k
+    return i.crop((x,y,x+598,y+598))
+def foto(s):return abre(next((p/'fotos').glob(s+'*')))
+def visor(s):return abre(l/('visor-geo-'+s+'.jpg'))
+def modelo(s):return abre(d/'servicio'/('LOD0-'+s+'.png'))
+def entrega():
+    pelo=visor('pelo')
+    cara=visor('cara')
+    for s,k in [('01',['frente','espalda','lado']),('02',['tres','posterior'])]:
+        a=foto(s)
+        guarda(junta(i for j,v in enumerate(k) for i in (a.crop((round(j*a.width/len(k)),0,round((j+1)*a.width/len(k)),a.height)),modelo(v))), 'uniforme-'+s)
+    guarda(junta(map(modelo,['torso','dorso','casco'])),'equipo')
+    guarda(junta(map(modelo,['mano','rodillas'])),'detalle')
+    guarda(junta([foto('03'),celda(pelo,0,1),celda(cara,2,2)]),'retrato')
+    guarda(junta([foto('04'),celda(pelo,1,1)]),'perfil')
+    guarda(junta([foto('05'),junta([celda(pelo,k,1) for k in (2,3)])]),'cabello')
+    a=foto('03')
+    y=495 if n=='Beltran' else 558
+    ojos=[a.crop((312,y-127,942,y+83))]
+    for b in [celda(pelo,0,1),celda(pelo,0,2),celda(cara,0,0)]:
+        ojos.append(b.crop((156,250,444,346)))
+    junta(ojos,False).save(l/'ojos.png')
+    vista=junta([celda(pelo,k,j) for j in (1,0) for k in range(4)])
+    vista.resize((8*152,152),Image.Resampling.LANCZOS).save(l/'distancia.png')
+    for i in ('03','04'):(l/('gris-'+i+'.png')).write_bytes((d/('gris-'+i+'.png')).read_bytes())
+    for i in ('frente','perfil'):
+        (l/('gris-'+i+'.png')).write_bytes((d/('gris-'+i+'.png')).read_bytes())
+    if n=='Dafne':
+        r=Path('Registro/geo-bd')
+        r.mkdir(exist_ok=True)
+        junta(abre(Path('Personajes',a,'datos/gris-frente.png')).convert('L').convert('RGB') for a in ('Beltran','Dafne')).save(r/'gris.png')
+        junta(abre(Path('Personajes',a,'laminas/visor-geo-uniforme.jpg')).crop((0,0,599,1095)) for a in ('Cosme','Beltran','Dafne','Mireya')).save(r/'cuatro.jpg',quality=96)
+if __name__=='__main__':entrega()

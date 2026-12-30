@@ -4,7 +4,13 @@ Cuatro personas inventadas, tres policías y una ciudadana, con cara, pelo, ropa
 
 - **[Cómo se hacen las personas](Como-se-hacen-las-personas.md)**: la receta completa, con todo el código dentro.
 - **[NPC](NPC)**: ese mismo código, ya en carpetas.
-- **Descargas**: en la versión publicada de este repositorio están `piezas.zip` (modelos, plaza y movimientos) y los tres vídeos.
+- **Descargas**: en la versión publicada de este repositorio (v1.0) están `piezas.zip` (modelos, plaza y movimientos) y los tres vídeos.
+
+## Treinta personas nuevas
+En la [versión 2.0](https://github.com/Cdevida/personas-3D/releases/tag/v2.0): servicios (Guardia Civil, sanitarios y militares), UIP, GEO, vecinos y ciudadanos. Cada una trae tres niveles de detalle para el juego y otro de cine, con 54 huesos, expresiones y animaciones.
+
+## Taller de modelaje
+[NPC/Taller-de-modelaje](NPC/Taller-de-modelaje) reúne las herramientas con las que se han hecho y su visor. Las texturas de base están en `Taller-de-modelaje.zip`, en la misma versión.
 
 ## Verlo
 1. Descomprime `piezas.zip` dentro de `NPC`.
