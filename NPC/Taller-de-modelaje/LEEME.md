@@ -155,5 +155,6 @@ Ajusta el borde completo del pantalón a la caña, recoge la tela sobrante sobre
 
 ## Licencias
 
+- Lo propio: Cdevida, CC BY 4.0.
 - Cuerpo base HM08, piel de partida, ojos, pestañas, dientes y lengua: MakeHuman, CC0.
 - `Visor/three`: three.js, MIT (ver su `LICENSE`).

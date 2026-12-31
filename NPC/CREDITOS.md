@@ -1,5 +1,7 @@
 # Créditos y licencias
 
+Lo propio es de Cdevida, con licencia CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es). Lo de otros autores conserva la suya.
+
 Las cuatro personas son inventadas. Si los modelos salen de este PC, este archivo va con ellos.
 
 | Qué | Autoría | Licencia |
