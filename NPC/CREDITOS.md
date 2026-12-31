@@ -17,6 +17,9 @@ Las cuatro personas son inventadas. Si los modelos salen de este PC, este archiv
 
 Propio: el pelo (mechones de otro proyecto propio), la plaza, la cabeza, el cuerpo y el visor.
 
+## Armas 3D
+Modelos y texturas propios, hechos en Blender con ayuda de IA. Las proporciones se tomaron de fotografías de Wikimedia Commons y de fichas públicas; ninguna foto va dentro de los modelos ni de las descargas.
+
 ## Herramientas
 - **npc-generator**, de NicoRuedaA: GPL-2.0. Está en `Taller/generador` y solo fabrica modelos. Su código, y el de `Taller/fabrica`, que deriva de él, no debe entrar en el juego. Si se reparte ese código, va con su licencia.
 - **Open City**, del mismo autor: Apache-2.0 / MIT; sus herramientas de personas, GPL-2.0.

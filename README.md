@@ -14,6 +14,24 @@ En la [versión 2.0](https://github.com/Cdevida/personas-3D/releases/tag/v2.0): 
 
 - [Biblioteca-de-movimientos.zip](https://github.com/Cdevida/personas-3D/releases/download/v2.1/Biblioteca-de-movimientos.zip) · 147 MB
 
+<!-- armas -->
+## Armas 3D
+118 piezas de atrezo para videojuegos, en la [versión 3.0](https://github.com/Cdevida/personas-3D/releases/tag/v3.0): cortas, largas, pesadas, de precisión, blancas, láseres inventados y las de las bandas del juego. Cada una trae tres niveles de detalle en GLB, fotos y una ficha con medidas, piezas móviles y anclajes. Solo el exterior: no sirven para fabricar ni para imprimir.
+
+- [Armas-Pistolas-y-revolveres.zip](https://github.com/Cdevida/personas-3D/releases/download/v3.0/Armas-Pistolas-y-revolveres.zip) · Pistolas y revólveres · 19 piezas · 290 MB
+- [Armas-Subfusiles-y-escopetas.zip](https://github.com/Cdevida/personas-3D/releases/download/v3.0/Armas-Subfusiles-y-escopetas.zip) · Subfusiles y escopetas · 14 piezas · 207 MB
+- [Armas-Fusiles.zip](https://github.com/Cdevida/personas-3D/releases/download/v3.0/Armas-Fusiles.zip) · Fusiles · 9 piezas · 120 MB
+- [Armas-Precision.zip](https://github.com/Cdevida/personas-3D/releases/download/v3.0/Armas-Precision.zip) · Fusiles de precisión · 14 piezas · 189 MB
+- [Armas-Ametralladoras.zip](https://github.com/Cdevida/personas-3D/releases/download/v3.0/Armas-Ametralladoras.zip) · Ametralladoras · 6 piezas · 87 MB
+- [Armas-Lanzadores-y-pesadas.zip](https://github.com/Cdevida/personas-3D/releases/download/v3.0/Armas-Lanzadores-y-pesadas.zip) · Lanzadores, morteros y lanzallamas · 17 piezas · 222 MB
+- [Armas-Granadas.zip](https://github.com/Cdevida/personas-3D/releases/download/v3.0/Armas-Granadas.zip) · Granadas y cargas · 11 piezas · 78 MB
+- [Armas-Laser-y-energia.zip](https://github.com/Cdevida/personas-3D/releases/download/v3.0/Armas-Laser-y-energia.zip) · Láseres y armas de energía inventadas · 10 piezas · 150 MB
+- [Armas-blancas.zip](https://github.com/Cdevida/personas-3D/releases/download/v3.0/Armas-blancas.zip) · Armas blancas · 8 piezas · 97 MB
+- [Armas-Bandas.zip](https://github.com/Cdevida/personas-3D/releases/download/v3.0/Armas-Bandas.zip) · Armas de las bandas del juego · 10 piezas · 142 MB
+
+![Las 118 piezas](imagenes/armas.jpg)
+<!-- /armas -->
+
 ## Taller de modelaje
 [NPC/Taller-de-modelaje](NPC/Taller-de-modelaje) reúne las herramientas con las que se han hecho y su visor. Las texturas de base están en `Taller-de-modelaje.zip`, en la misma versión.
 
@@ -23,7 +41,7 @@ En la [versión 2.0](https://github.com/Cdevida/personas-3D/releases/tag/v2.0): 
 3. En `NPC/Visor`, ejecuta `node empaqueta.mjs` y abre `Visor.html`.
 
 ## Licencias
-**[Creative Commons Atribución 4.0 (CC BY 4.0)](LICENSE)** para todo lo propio: personas, ropa, movimientos, imágenes, guías y código. Cualquiera puede usarlo, modificarlo y venderlo, también en juegos comerciales, si cita al autor. Por ejemplo:
+**[Creative Commons Atribución 4.0 (CC BY 4.0)](LICENSE)** para todo lo propio: personas, ropa, armas, movimientos, imágenes, guías y código. Cualquiera puede usarlo, modificarlo y venderlo, también en juegos comerciales, si cita al autor. Por ejemplo:
 
 > Personas 3D, por Cdevida (https://github.com/Cdevida/personas-3D), CC BY 4.0
 
