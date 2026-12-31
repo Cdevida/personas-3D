@@ -9,6 +9,11 @@ Cuatro personas inventadas, tres policías y una ciudadana, con cara, pelo, ropa
 ## Treinta personas nuevas
 En la [versión 2.0](https://github.com/Cdevida/personas-3D/releases/tag/v2.0): servicios (Guardia Civil, sanitarios y militares), UIP, GEO, vecinos y ciudadanos. Cada una trae tres niveles de detalle para el juego y otro de cine, con 54 huesos, expresiones y animaciones.
 
+## Biblioteca de movimientos
+901 movimientos y gestos, en la [versión 2.1](https://github.com/Cdevida/personas-3D/releases/tag/v2.1): calle, armas, gestos, acción, oficios, generales, cotidianos, especiales, UIP y vehículos. Vienen en GLB, uno por categoría, y comprimidos en variante de hombre y de mujer.
+
+- [Biblioteca-de-movimientos.zip](https://github.com/Cdevida/personas-3D/releases/download/v2.1/Biblioteca-de-movimientos.zip) · 147 MB
+
 ## Taller de modelaje
 [NPC/Taller-de-modelaje](NPC/Taller-de-modelaje) reúne las herramientas con las que se han hecho y su visor. Las texturas de base están en `Taller-de-modelaje.zip`, en la misma versión.
 
